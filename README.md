@@ -23,3 +23,8 @@ This repository demonstrates Continuous Integration (CI), unit testing, cron sch
 ### Task 4 — Matrix Builds & Python Version Note
 - Uses `strategy.matrix` to run tests across multiple Python versions.
 - Note: Older Python versions (`3.7`, `3.8`, `3.9`) have reached end-of-life (EOL) and are not available on the current `ubuntu-latest` (`Ubuntu 26.04`) runner image, while supported versions (`3.10`, `3.11`, `3.12`) run and pass the test suite.
+## Bonus Task — Self-Hosted Runner
+
+- Configured a self-hosted runner (`DESKTOP-AMELR8V`, Linux x64) under **Settings > Actions > Runners**.
+- Downloaded and extracted the runner package, configured it with `./config.sh`, and started it with `./run.sh`.
+- Added `.github/workflows/self-hosted.yml` using `runs-on: self-hosted` and verified successful workflow execution in **Actions**.
